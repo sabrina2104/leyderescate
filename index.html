@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Cuánto más pagaría usted en salud y renta con la Ley de Rescate?</title>
+<style>html,body{margin:0;background:#fff;font-family:Arial,Helvetica,sans-serif}</style></head>
+<body>
+<div class="clr" id="clr-root">
+<style>
+.clr{--bg:#ffffff;--soft:#ebf6fc;--ink:#1b1b1b;--muted:#606060;--line:#a8d7f1;--accent:#009bd4;--accent-soft:#d5ebf9;font-family:inherit;color:var(--ink);background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.clr *{box-sizing:border-box}
+.clr h2,.clr p,.clr table,.clr td,.clr th,.clr label,.clr button,.clr input,.clr span,.clr div,.clr b,.clr small{font-family:inherit;letter-spacing:normal;text-transform:none}
+.clr .clr-wrap{max-width:760px;margin:0 auto;padding:18px 14px 26px;background:var(--soft);border-radius:12px}
+.clr .clr-tag{display:inline-block;background:var(--accent-soft);color:var(--ink);font-size:12px;font-weight:600;padding:3px 9px;border-radius:20px;margin:0 0 8px}
+.clr h2{font-size:22px;line-height:1.25;margin:0 0 6px;color:var(--ink);font-weight:700}
+.clr .clr-sub{font-size:15px;line-height:1.45;color:var(--muted);margin:0 0 14px}
+.clr .clr-box{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+.clr label.clr-lab{display:block;font-weight:700;font-size:15px;margin:0 0 6px;color:var(--ink)}
+.clr .clr-in{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.clr .clr-in span{font-size:18px;font-weight:700}
+.clr .clr-num{width:190px;max-width:100%;font-size:18px;padding:8px 10px;border:1.5px solid var(--accent);border-radius:8px;color:var(--ink);background:#fff;margin:0}
+.clr .clr-sm{font-size:13px;color:var(--muted);margin:6px 0 0}
+.clr input[type=range]{width:100%;accent-color:var(--accent);margin:10px 0 2px;height:28px}
+.clr .clr-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.clr .clr-chips button{font-size:14px;border:1.5px solid var(--accent);background:#fff;color:var(--ink);padding:7px 12px;border-radius:8px;cursor:pointer;margin:0;line-height:1.2}
+.clr .clr-chips button.clr-on{background:var(--accent);color:#fff;font-weight:600}
+.clr .clr-res{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 10px}
+.clr .clr-res>div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px}
+.clr .clr-res>div.clr-hl{background:var(--line)}
+.clr .clr-k{font-size:13px;color:var(--muted);margin:0 0 3px}
+.clr .clr-v{font-size:22px;font-weight:700;color:var(--ink)}
+.clr .clr-split{font-size:15px;line-height:1.45;margin:0 0 12px}
+.clr .clr-tw{overflow-x:auto;background:var(--bg);border:1px solid var(--line);border-radius:10px}
+.clr table{width:100%;border-collapse:collapse;font-size:14px;margin:0;border:0}
+.clr th{background:var(--accent-soft);color:var(--ink);text-align:right;padding:8px 8px;font-weight:700;border:0}
+.clr th:first-child,.clr td:first-child{text-align:left}
+.clr td{padding:8px 8px;text-align:right;border:0;border-top:1px solid var(--line);vertical-align:top;color:var(--ink)}
+.clr td:first-child{font-weight:600;width:34%}
+.clr td:not(:first-child),.clr th{white-space:nowrap}
+.clr td small{display:block;color:var(--muted);font-size:12px;font-weight:400}
+.clr tr.clr-tot td{background:var(--accent-soft);font-weight:700}
+.clr tr.clr-mes td{background:var(--line);font-weight:700}
+.clr .clr-fn{font-size:12.5px;line-height:1.5;color:var(--muted);margin:12px 0 0}
+@media(max-width:560px){.clr .clr-res{grid-template-columns:1fr 1fr}.clr .clr-res>div:last-child{grid-column:span 2}.clr h2{font-size:20px}.clr .clr-v{font-size:19px}.clr table{font-size:11px}.clr th,.clr td{padding:7px 3px}.clr th{font-size:10.5px}.clr td small{font-size:10.5px}}
+</style>
+<div class="clr-wrap">
+  <div class="clr-tag">Texto aprobado por el Senado</div>
+  <h2>¿Cuánto más pagaría usted en salud y renta con la Ley de Rescate?</h2>
+  <p class="clr-sub">Escriba su salario mensual y elija cuántos dependientes económicos tiene. La calculadora compara lo que paga hoy en aportes e impuesto de renta con lo que pagaría con el texto aprobado por la plenaria del Senado.</p>
+  <div class="clr-box">
+    <label class="clr-lab" for="clr-num">Salario mensual</label>
+    <div class="clr-in"><span>$</span><input class="clr-num" id="clr-num" inputmode="numeric" autocomplete="off" value="10'000.000" aria-label="Salario mensual en pesos"></div>
+    <input type="range" id="clr-rng" min="1750905" max="40000000" step="50000" value="10000000" aria-label="Salario mensual">
+    <p class="clr-sm" id="clr-sml"></p>
+    <label class="clr-lab" style="margin-top:12px">Dependientes económicos</label>
+    <div class="clr-chips" id="clr-deps"></div>
+  </div>
+  <div class="clr-res">
+    <div class="clr-hl"><div class="clr-k">Pagaría de más al mes</div><div class="clr-v" id="clr-rm"></div></div>
+    <div><div class="clr-k">Pagaría de más al año</div><div class="clr-v" id="clr-ra"></div></div>
+    <div><div class="clr-k">Proporción de su ingreso del año</div><div class="clr-v" id="clr-rp"></div></div>
+  </div>
+  <p class="clr-split" id="clr-split"></p>
+  <div class="clr-tw"><table>
+    <thead><tr><th>En pesos, al año</th><th>Hoy</th><th>Con la ley</th><th>Diferencia</th></tr></thead>
+    <tbody id="clr-tb"></tbody>
+  </table></div>
+  <p class="clr-fn">Fuente: Insilab, con el texto aprobado por la plenaria del Senado el 18 de diciembre de 2026. Falta la votación de la Cámara de Representantes y la conciliación, así que las cifras pueden cambiar. Cálculos con la UVT (52.374 pesos) y el salario mínimo (1'750.905 pesos) de 2026. El ingreso del año suma 12 salarios y la prima, que no paga aportes. Aportes del trabajador: pensión de 4 por ciento, Fondo de Solidaridad Pensional desde 4 salarios mínimos y salud de 4 por ciento hoy; con la ley, 4 por ciento hasta 3 salarios mínimos, 4,5 de 3 a 4, 5,5 de 4 a 10, 6 de 10 a 20 y 6,5 de 20 a 25, sobre todo el salario. Renta exenta de 25 por ciento con tope de 790 UVT hoy y 630 UVT con la ley; límite de rentas exentas y deducciones de 1.340 y 1.180 UVT. Deducción por dependiente de 72 UVT hoy y 36 UVT con la ley, hasta cuatro. La renta del año se divide entre 12. No incluye otras deducciones (dependientes del artículo 387, intereses de vivienda, medicina prepagada, aportes voluntarios), el salario integral ni el IVA.</p>
+</div>
+<script>
+(function(){
+var U=52374, SM=1750905, MAX=40000000;
+function $(id){return document.getElementById(id);}
+function fmt(x){ // 10'000.000
+  var n=Math.round(Math.abs(x)), s=String(n), g=[];
+  while(s.length>3){g.unshift(s.slice(-3)); s=s.slice(0,-3);} g.unshift(s);
+  if(g.length<3) return g.join('.');
+  var k=g.length-2; return g.slice(0,k).join('.')+"'"+g.slice(k).join('.');
+}
+function mil(x){return fmt(Math.round(x/1000)*1000);}
+function dec(x,d){return x.toFixed(d).replace('.',',');}
+function taxHoy(u){
+  if(u<=1090) return 0; if(u<=1700) return .19*(u-1090); if(u<=4100) return 116+.28*(u-1700);
+  if(u<=8670) return 788+.33*(u-4100); if(u<=18970) return 2296+.35*(u-8670); if(u<=31000) return 5901+.37*(u-18970);
+  return 10352+.39*(u-31000);
+}
+function taxLey(u){
+  if(u<=720) return 0; if(u<=1090) return .09*(u-720); if(u<=1700) return 33.3+.19*(u-1090);
+  if(u<=4100) return 149.2+.28*(u-1700); if(u<=8670) return 821.2+.33*(u-4100);
+  return 2329.3+.39*(u-8670);
+}
+function salLey(n){return n<=3?.04:n<=4?.045:n<=10?.055:n<=20?.06:.065;}
+function fsp(n){if(n<4)return 0; if(n<16)return .01; if(n>=20)return .02; return .01+.002*(Math.floor(n)-15);}
+function calc(s,ley,dep){
+  var n=s/SM, ibc=Math.min(s,25*SM), ing=13*s;
+  var pen=.04*ibc*12, sr=ley?salLey(n):.04, sal=sr*ibc*12, fr=fsp(n), fs=fr*ibc*12;
+  var ap=pen+sal+fs, neto=ing-ap;
+  var ex=Math.min(.25*neto,(ley?630:790)*U,(ley?1180:1340)*U,.4*neto);
+  var ded=dep*(ley?36:72)*U, rg=Math.max(0,neto-ex-ded), imp=(ley?taxLey:taxHoy)(rg/U)*U;
+  return {ing:ing,pen:pen,sal:sal,sr:sr,fs:fs,fr:fr,ap:ap,ex:ex,ded:ded,rg:rg,imp:imp,tot:ap+imp};
+}
+function pct(r){return dec(r*100,r*100%1?1:0).replace(',0','')+' %';}
+var dep=0, cur=10000000;
+$('clr-deps').innerHTML=[0,1,2,3,4].map(function(i){return '<button type="button" data-d="'+i+'"'+(i===0?' class="clr-on"':'')+'>'+(i===0?'Ninguno':i)+'</button>';}).join('');
+var bs=$('clr-deps').querySelectorAll('button');
+for(var i=0;i<bs.length;i++){bs[i].onclick=function(){dep=+this.getAttribute('data-d');for(var j=0;j<bs.length;j++)bs[j].className=(bs[j]===this?'clr-on':'');draw();};}
+function setSal(v,fromNum){v=Math.max(SM,Math.min(MAX,v)); cur=v; $('clr-rng').value=v; if(!fromNum) $('clr-num').value=fmt(v); draw();}
+$('clr-rng').oninput=function(){setSal(+this.value);};
+$('clr-num').oninput=function(){var v=+this.value.replace(/\D/g,''); if(v>=SM && v<=MAX){setSal(v,true);}};
+$('clr-num').onchange=function(){var v=+this.value.replace(/\D/g,''); setSal(v||SM);};
+function df(x){return Math.abs(x)<1?'—':(x>0?'+ ':'− ')+fmt(x);}
+function row(l,a,b,d,c){return '<tr'+(c?' class="'+c+'"':'')+'><td>'+l+'</td><td>'+a+'</td><td>'+b+'</td><td>'+d+'</td></tr>';}
+function draw(){
+  var s=cur, A=calc(s,false,dep), B=calc(s,true,dep), D=B.tot-A.tot;
+  $('clr-sml').textContent='Equivale a '+dec(s/SM,1)+' salarios mínimos de 2026.';
+  $('clr-rm').textContent=D<1?'$0':'$'+mil(D/12);
+  $('clr-ra').textContent=D<1?'$0':'$'+mil(D);
+  $('clr-rp').textContent=pct(D/A.ing);
+  var ds=B.sal-A.sal, dt=B.imp-A.imp;
+  $('clr-split').innerHTML = D<1 ? 'Con este salario no cambiaría lo que paga en aportes ni en renta.' :
+    (ds<1 ? 'Todo lo que pagaría de más es impuesto de renta. Su aporte a salud no cambia.' :
+     (dt<1 ? 'Todo lo que pagaría de más es aporte a salud. Su impuesto de renta no cambia.' :
+      'De lo que pagaría de más al año, <b>$'+mil(ds)+'</b> son aportes a salud y <b>$'+mil(dt)+'</b> son impuesto de renta.'));
+  var h='';
+  h+=row('Ingreso del año<small>12 salarios y la prima</small>',fmt(A.ing),fmt(B.ing),'—');
+  h+=row('Aporte a pensión<small>4 %</small>',fmt(A.pen),fmt(B.pen),'—');
+  h+=row('Aporte a salud<small>'+pct(A.sr)+' hoy; '+pct(B.sr)+' con la ley</small>',fmt(A.sal),fmt(B.sal),df(B.sal-A.sal));
+  if(A.fr) h+=row('Fondo de Solidaridad Pensional<small>'+pct(A.fr)+'</small>',fmt(A.fs),fmt(B.fs),'—');
+  h+=row('Renta exenta<small>25 %, con tope</small>',fmt(A.ex),fmt(B.ex),df(B.ex-A.ex));
+  if(dep) h+=row('Deducción por dependientes<small>'+dep+' × 72 UVT hoy; '+dep+' × 36 UVT con la ley</small>',fmt(A.ded),fmt(B.ded),df(B.ded-A.ded));
+  h+=row('Renta gravable',fmt(A.rg),fmt(B.rg),df(B.rg-A.rg));
+  h+=row('Impuesto de renta',fmt(A.imp),fmt(B.imp),df(B.imp-A.imp));
+  h+=row('Total del año<small>aportes e impuesto</small>',fmt(A.tot),fmt(B.tot),df(D),'clr-tot');
+  h+=row('Total al mes<small>total del año entre 12</small>',mil(A.tot/12),mil(B.tot/12),Math.abs(D/12)<500?'—':'+ '+mil(D/12),'clr-mes');
+  $('clr-tb').innerHTML=h;
+  if(window.parent!==window){try{window.parent.postMessage({tipo:'calc-rescate-altura',altura:document.documentElement.scrollHeight},'*');}catch(e){}}
+}
+draw();
+})();
+</script>
+</div>
+
+<script>window.addEventListener('resize',function(){try{window.parent.postMessage({tipo:'calc-rescate-altura',altura:document.documentElement.scrollHeight},'*');}catch(e){}});</script>
+</body></html>
